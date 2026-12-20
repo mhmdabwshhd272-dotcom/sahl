@@ -28,8 +28,8 @@ android {
         applicationId = "io.github.moudjib16.sahl"
         minSdk = 26
         targetSdk = 37
-        versionCode = 6
-        versionName = "1.4.1"
+        versionCode = 8
+        versionName = "1.4.3-2026"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
