@@ -1,96 +1,86 @@
 <resources>
-    <string name="subscriptions_title">Subscriptions</string>
-    <string name="subscriptions_add">Add subscription</string>
-    <string name="subscriptions_new">New subscription</string>
-    <string name="subscriptions_edit">Edit subscription</string>
-    <string name="subscriptions_close">Close</string>
-    <string name="subscriptions_save">Save</string>
-    <string name="subscriptions_more">More options</string>
-
-    <string name="subscriptions_monthly_equivalent">Monthly total</string>
-    <string name="subscriptions_yearly_total">Yearly</string>
-    <string name="subscriptions_per_month">per month</string>
+    <string name="subscriptions_title">الاشتراكات</string>
+    <string name="subscriptions_add">إضافة اشتراك</string>
+    <string name="subscriptions_new">اشتراك جديد</string>
+    <string name="subscriptions_edit">تعديل الاشتراك</string>
+    <string name="subscriptions_close">إغلاق</string>
+    <string name="subscriptions_save">حفظ</string>
+    <string name="subscriptions_more">خيارات إضافية</string>
+    <string name="subscriptions_monthly_equivalent">المجموع الشهري</string>
+    <string name="subscriptions_yearly_total">سنوياً</string>
+    <string name="subscriptions_per_month">شهرياً</string>
     <plurals name="subscriptions_active_count">
-        <item quantity="one">%d active</item>
-        <item quantity="other">%d active</item>
+        <item quantity="one">%d نشط</item>
+        <item quantity="other">%d نشط</item>
     </plurals>
-    <string name="subscriptions_none_yet">No subscriptions yet</string>
-    <string name="subscriptions_none_active">No active subscriptions</string>
-    <string name="subscriptions_dashboard_next">Next: %1$s (%2$s)</string>
+    <string name="subscriptions_none_yet">لا اشتراكات بعد</string>
+    <string name="subscriptions_none_active">لا اشتراكات نشطة</string>
+    <string name="subscriptions_dashboard_next">التالي: %1$s (%2$s)</string>
     <plurals name="subscriptions_days_count">
-        <item quantity="one">%d day</item>
-        <item quantity="other">%d days</item>
+        <item quantity="one">%d يوم</item>
+        <item quantity="other">%d أيام</item>
     </plurals>
-
-    <string name="subscriptions_filter_active">Active</string>
-    <string name="subscriptions_filter_paused">Paused</string>
-    <string name="subscriptions_filter_cancelled">Cancelled</string>
-    <string name="subscriptions_filter_all">All</string>
-
-    <string name="subscriptions_empty_title">No subscriptions yet</string>
-    <string name="subscriptions_empty_message">Keep recurring bills and services in one place so renewals never catch you off guard.</string>
-    <string name="subscriptions_empty_active_title">No active subscriptions</string>
-    <string name="subscriptions_empty_active_message">Active subscriptions appear here with their monthly and yearly totals.</string>
-    <string name="subscriptions_empty_paused_title">Nothing paused</string>
-    <string name="subscriptions_empty_paused_message">Paused subscriptions wait here until you resume them.</string>
-    <string name="subscriptions_empty_cancelled_title">Nothing cancelled</string>
-    <string name="subscriptions_empty_cancelled_message">Subscriptions you cancel move here for reference.</string>
-
-    <string name="subscriptions_name">Service</string>
-    <string name="subscriptions_cycle">Billing cycle</string>
-    <string name="subscriptions_cycle_weekly">Weekly</string>
-    <string name="subscriptions_cycle_monthly">Monthly</string>
-    <string name="subscriptions_cycle_quarterly">Quarterly</string>
-    <string name="subscriptions_cycle_yearly">Yearly</string>
-    <string name="subscriptions_cycle_weekly_short">week</string>
-    <string name="subscriptions_cycle_monthly_short">month</string>
-    <string name="subscriptions_cycle_quarterly_short">3 mo</string>
-    <string name="subscriptions_cycle_yearly_short">year</string>
-
-    <string name="subscriptions_next_renewal">Next renewal</string>
-    <string name="subscriptions_status">Status</string>
-    <string name="subscriptions_status_active">Active</string>
-    <string name="subscriptions_status_paused">Paused</string>
-    <string name="subscriptions_status_cancelled">Cancelled</string>
-
-    <string name="subscriptions_reminder">Reminder</string>
-    <string name="subscriptions_reminder_off">Off</string>
-    <string name="subscriptions_reminder_same_day">Same day</string>
-    <string name="subscriptions_reminder_1_day">1 day before</string>
-    <string name="subscriptions_reminder_3_days">3 days before</string>
-    <string name="subscriptions_has_reminder">Reminder set</string>
-    <string name="subscriptions_notifications_off">Notifications are off for Sahl, so this reminder won\'t appear. You can turn them on in system settings.</string>
-    <string name="subscriptions_color">Color</string>
-    <string name="subscriptions_note">Note</string>
-
-    <string name="subscriptions_due_today">Due today</string>
-    <string name="subscriptions_renews_tomorrow">Renews tomorrow</string>
+    <string name="subscriptions_filter_active">نشط</string>
+    <string name="subscriptions_filter_paused">متوقف مؤقتاً</string>
+    <string name="subscriptions_filter_cancelled">ملغي</string>
+    <string name="subscriptions_filter_all">الكل</string>
+    <string name="subscriptions_empty_title">لا اشتراكات بعد</string>
+    <string name="subscriptions_empty_message">اجمع الفواتير المتكررة والخدمات في مكان واحد حتى لا تفاجئك التجديدات أبداً.</string>
+    <string name="subscriptions_empty_active_title">لا اشتراكات نشطة</string>
+    <string name="subscriptions_empty_active_message">تظهر الاشتراكات النشطة هنا مع مجاميعها الشهرية والسنوية.</string>
+    <string name="subscriptions_empty_paused_title">لا شيء متوقف مؤقتاً</string>
+    <string name="subscriptions_empty_paused_message">الاشتراكات المتوقفة مؤقتاً تنتظر هنا حتى تستأنفها.</string>
+    <string name="subscriptions_empty_cancelled_title">لا شيء ملغي</string>
+    <string name="subscriptions_empty_cancelled_message">الاشتراكات التي تلغيها تنتقل إلى هنا للمرجع.</string>
+    <string name="subscriptions_name">الخدمة</string>
+    <string name="subscriptions_cycle">دورة الفوترة</string>
+    <string name="subscriptions_cycle_weekly">أسبوعي</string>
+    <string name="subscriptions_cycle_monthly">شهري</string>
+    <string name="subscriptions_cycle_quarterly">ربع سنوي</string>
+    <string name="subscriptions_cycle_yearly">سنوي</string>
+    <string name="subscriptions_cycle_weekly_short">أسبوع</string>
+    <string name="subscriptions_cycle_monthly_short">شهر</string>
+    <string name="subscriptions_cycle_quarterly_short">3 أشهر</string>
+    <string name="subscriptions_cycle_yearly_short">سنة</string>
+    <string name="subscriptions_next_renewal">التجديد التالي</string>
+    <string name="subscriptions_status">الحالة</string>
+    <string name="subscriptions_status_active">نشط</string>
+    <string name="subscriptions_status_paused">متوقف مؤقتاً</string>
+    <string name="subscriptions_status_cancelled">ملغي</string>
+    <string name="subscriptions_reminder">التذكير</string>
+    <string name="subscriptions_reminder_off">متوقف</string>
+    <string name="subscriptions_reminder_same_day">نفس اليوم</string>
+    <string name="subscriptions_reminder_1_day">قبل يوم واحد</string>
+    <string name="subscriptions_reminder_3_days">قبل 3 أيام</string>
+    <string name="subscriptions_has_reminder">تم تعيين التذكير</string>
+    <string name="subscriptions_notifications_off">الإشعارات متوقفة لتطبيق سهل، لذلك لن يظهر هذا التذكير. يمكنك تشغيلها في إعدادات النظام.</string>
+    <string name="subscriptions_color">اللون</string>
+    <string name="subscriptions_note">ملاحظة</string>
+    <string name="subscriptions_due_today">يستحق اليوم</string>
+    <string name="subscriptions_renews_tomorrow">يجدد غداً</string>
     <plurals name="subscriptions_overdue_days">
-        <item quantity="one">Due %d day ago</item>
-        <item quantity="other">Due %d days ago</item>
+        <item quantity="one">مستحق منذ %d يوم</item>
+        <item quantity="other">مستحق منذ %d أيام</item>
     </plurals>
     <plurals name="subscriptions_renews_in_days">
-        <item quantity="one">Renews in %d day</item>
-        <item quantity="other">Renews in %d days</item>
+        <item quantity="one">يجدد بعد %d يوم</item>
+        <item quantity="other">يجدد بعد %d أيام</item>
     </plurals>
-    <string name="subscriptions_renews_on">Renews %1$s</string>
-
-    <string name="subscriptions_mark_paid">Mark paid</string>
-    <string name="subscriptions_pause">Pause</string>
-    <string name="subscriptions_resume">Resume</string>
-    <string name="subscriptions_cancel_subscription">Cancel subscription</string>
-    <string name="subscriptions_delete">Delete</string>
-
-    <string name="subscriptions_marked_paid">Renewal recorded</string>
-    <string name="subscriptions_log_expense">Log expense</string>
-    <string name="subscriptions_deleted">Subscription deleted</string>
-    <string name="subscriptions_undo">Undo</string>
-
-    <string name="subscriptions_reminder_overdue">%1$s renewal is overdue</string>
-    <string name="subscriptions_reminder_today">%1$s renews today</string>
-    <string name="subscriptions_reminder_tomorrow">%1$s renews tomorrow</string>
+    <string name="subscriptions_renews_on">يجدد %1$s</string>
+    <string name="subscriptions_mark_paid">وضع علامة مدفوع</string>
+    <string name="subscriptions_pause">إيقاف مؤقت</string>
+    <string name="subscriptions_resume">استئناف</string>
+    <string name="subscriptions_cancel_subscription">إلغاء الاشتراك</string>
+    <string name="subscriptions_delete">حذف</string>
+    <string name="subscriptions_marked_paid">تم تسجيل التجديد</string>
+    <string name="subscriptions_log_expense">تسجيل مصروف</string>
+    <string name="subscriptions_deleted">تم حذف الاشتراك</string>
+    <string name="subscriptions_undo">تراجع</string>
+    <string name="subscriptions_reminder_overdue">تجديد %1$s متأخر</string>
+    <string name="subscriptions_reminder_today">%1$s يجدد اليوم</string>
+    <string name="subscriptions_reminder_tomorrow">%1$s يجدد غداً</string>
     <plurals name="subscriptions_reminder_in_days">
-        <item quantity="one">%1$s renews in %2$d day</item>
-        <item quantity="other">%1$s renews in %2$d days</item>
+        <item quantity="one">%1$s يجدد بعد %2$d يوم</item>
+        <item quantity="other">%1$s يجدد بعد %2$d أيام</item>
     </plurals>
 </resources>
