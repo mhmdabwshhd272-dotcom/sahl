@@ -4,8 +4,22 @@
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
+
+    <!-- دفتر الديون - نسخة بيضاء -->
     <path
-        android:fillColor="#FFFFFFFF"
-        android:fillType="evenOdd"
-        android:pathData="M54,24L62.79,32.79L75.21,32.79L75.21,45.21L84,54L75.21,62.79L75.21,75.21L62.79,75.21L54,84L45.21,75.21L32.79,75.21L32.79,62.79L24,54L32.79,45.21L32.79,32.79L45.21,32.79Z M54,40L58.1,44.1L63.9,44.1L63.9,49.9L68,54L63.9,58.1L63.9,63.9L58.1,63.9L54,68L49.9,63.9L44.1,63.9L44.1,58.1L40,54L44.1,49.9L44.1,44.1L49.9,44.1Z M54,44L56.93,46.93L61.07,46.93L61.07,51.07L64,54L61.07,56.93L61.07,61.07L56.93,61.07L54,64L51.07,61.07L46.93,61.07L46.93,56.93L44,54L46.93,51.07L46.93,46.93L51.07,46.93Z" />
+        android:fillColor="#FFFFFF"
+        android:pathData="M20,34 L52,26 L52,82 L20,76 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M52,26 L88,34 L88,76 L52,82 Z" />
+
+    <!-- عملة -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M70,70 m-11,0 a11,11 0 1,0 22,0 a11,11 0 1,0 -22,0" />
+
+    <!-- نجمة -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,6 L58,18 L70,14 L62,24 L74,28 L62,32 L70,42 L58,38 L54,50 L50,38 L38,42 L46,32 L34,28 L46,24 L38,14 L50,18 Z" />
 </vector>
