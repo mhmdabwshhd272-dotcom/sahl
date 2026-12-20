@@ -1,45 +1,42 @@
 <resources>
-    <string name="shopping_title">Shopping</string>
-    <string name="shopping_default_list">Groceries</string>
-
-    <string name="shopping_choose_list">Choose a list</string>
-    <string name="shopping_new_list">New list</string>
-    <string name="shopping_share_list">Share list</string>
-    <string name="shopping_rename_list">Rename list</string>
-    <string name="shopping_delete_list">Delete list</string>
-    <string name="shopping_delete_list_title">Delete %1$s?</string>
-    <string name="shopping_delete_list_message">Its items are deleted too.</string>
-    <string name="shopping_list_name">List name</string>
-    <string name="shopping_more">More options</string>
-    <string name="shopping_save">Save</string>
-    <string name="shopping_cancel">Cancel</string>
-    <string name="shopping_delete">Delete</string>
-
-    <string name="shopping_add_hint">Add an item</string>
-    <string name="shopping_quantity_hint">Qty</string>
-    <string name="shopping_add">Add</string>
-    <string name="shopping_empty_title">Nothing to buy</string>
-    <string name="shopping_empty_message">Type what you need above; the keyboard stays open for the next item.</string>
-    <string name="shopping_in_cart">In the cart (%1$d)</string>
-    <string name="shopping_search_in_cart">In the cart</string>
-    <string name="shopping_show_cart">Show items in the cart</string>
-    <string name="shopping_hide_cart">Hide items in the cart</string>
-    <string name="shopping_clear">Clear</string>
-    <string name="shopping_edit_item">Edit item</string>
-    <string name="shopping_item_name">Item</string>
-    <string name="shopping_quantity">Quantity</string>
-    <string name="shopping_item_checked">%1$s in cart</string>
-    <string name="shopping_log_expense">Log expense</string>
-    <string name="shopping_item_deleted">Item deleted</string>
+    <string name="shopping_title">السوق</string>
+    <string name="shopping_default_list">البقالة</string>
+    <string name="shopping_choose_list">اختر قائمة</string>
+    <string name="shopping_new_list">قائمة جديدة</string>
+    <string name="shopping_share_list">مشاركة القائمة</string>
+    <string name="shopping_rename_list">إعادة تسمية القائمة</string>
+    <string name="shopping_delete_list">حذف القائمة</string>
+    <string name="shopping_delete_list_title">حذف %1$s؟</string>
+    <string name="shopping_delete_list_message">سيتم حذف عناصرها أيضاً.</string>
+    <string name="shopping_list_name">اسم القائمة</string>
+    <string name="shopping_more">خيارات إضافية</string>
+    <string name="shopping_save">حفظ</string>
+    <string name="shopping_cancel">إلغاء</string>
+    <string name="shopping_delete">حذف</string>
+    <string name="shopping_add_hint">أضف عنصراً</string>
+    <string name="shopping_quantity_hint">الكمية</string>
+    <string name="shopping_add">إضافة</string>
+    <string name="shopping_empty_title">لا شيء للشراء</string>
+    <string name="shopping_empty_message">اكتب ما تحتاجه بالأعلى، ستبقى لوحة المفاتيح مفتوحة للعنصر التالي.</string>
+    <string name="shopping_in_cart">في السلة (%1$d)</string>
+    <string name="shopping_search_in_cart">في السلة</string>
+    <string name="shopping_show_cart">إظهار العناصر في السلة</string>
+    <string name="shopping_hide_cart">إخفاء العناصر في السلة</string>
+    <string name="shopping_clear">مسح</string>
+    <string name="shopping_edit_item">تعديل العنصر</string>
+    <string name="shopping_item_name">العنصر</string>
+    <string name="shopping_quantity">الكمية</string>
+    <string name="shopping_item_checked">%1$s في السلة</string>
+    <string name="shopping_log_expense">تسجيل مصروف</string>
+    <string name="shopping_item_deleted">تم حذف العنصر</string>
     <plurals name="shopping_items_cleared">
-        <item quantity="one">%d item cleared</item>
-        <item quantity="other">%d items cleared</item>
+        <item quantity="one">تم مسح عنصر واحد</item>
+        <item quantity="other">تم مسح %d عناصر</item>
     </plurals>
-    <string name="shopping_undo">Undo</string>
-
+    <string name="shopping_undo">تراجع</string>
     <plurals name="shopping_to_buy">
-        <item quantity="one">%d to buy</item>
-        <item quantity="other">%d to buy</item>
+        <item quantity="one">%d للشراء</item>
+        <item quantity="other">%d للشراء</item>
     </plurals>
-    <string name="shopping_names_and_more">%1$s and %2$d more</string>
+    <string name="shopping_names_and_more">%1$s و %2$d آخرون</string>
 </resources>
