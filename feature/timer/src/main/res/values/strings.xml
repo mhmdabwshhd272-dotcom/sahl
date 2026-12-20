@@ -1,54 +1,47 @@
 <resources>
-    <string name="timer_title">Study timer</string>
-
-    <string name="timer_focus">Focus</string>
-    <string name="timer_short_break">Short break</string>
-    <string name="timer_long_break">Long break</string>
-
-    <string name="timer_pause">Pause</string>
-    <string name="timer_resume">Resume</string>
-    <string name="timer_stop">Stop</string>
-    <string name="timer_skip">Skip</string>
-    <string name="timer_start">Start</string>
-    <string name="timer_start_phase">Start %1$s</string>
-
-    <string name="timer_notification_paused">Paused, %1$s left</string>
-    <string name="timer_notification_next">Next: %1$s, %2$d min</string>
-    <string name="timer_focus_finished">Focus finished</string>
-    <string name="timer_break_finished">Break over</string>
-
-    <string name="timer_label_hint">What are you studying? (optional)</string>
-    <string name="timer_lengths">%1$s focus, %2$s break</string>
+    <string name="timer_title">مؤقت الدراسة</string>
+    <string name="timer_focus">تركيز</string>
+    <string name="timer_short_break">استراحة قصيرة</string>
+    <string name="timer_long_break">استراحة طويلة</string>
+    <string name="timer_pause">إيقاف مؤقت</string>
+    <string name="timer_resume">استئناف</string>
+    <string name="timer_stop">إيقاف</string>
+    <string name="timer_skip">تخطي</string>
+    <string name="timer_start">بدء</string>
+    <string name="timer_start_phase">بدء %1$s</string>
+    <string name="timer_notification_paused">متوقف مؤقتاً، تبقى %1$s</string>
+    <string name="timer_notification_next">التالي: %1$s، %2$d دقيقة</string>
+    <string name="timer_focus_finished">انتهى التركيز</string>
+    <string name="timer_break_finished">انتهت الاستراحة</string>
+    <string name="timer_label_hint">ما الذي تدرسه؟ (اختياري)</string>
+    <string name="timer_lengths">تركيز %1$s، استراحة %2$s</string>
     <plurals name="timer_minutes">
-        <item quantity="one">%d min</item>
-        <item quantity="other">%d min</item>
+        <item quantity="one">دقيقة واحدة</item>
+        <item quantity="other">%d دقائق</item>
     </plurals>
-    <string name="timer_start_phase_minutes">Start %1$s, %2$d min</string>
-    <string name="timer_notifications_off">Allow notifications in Android settings so the timer can ring when Sahl is closed.</string>
-
-    <string name="timer_settings_title">Timer lengths</string>
-    <string name="timer_setting_focus">Focus (minutes)</string>
-    <string name="timer_setting_short_break">Short break (minutes)</string>
-    <string name="timer_setting_long_break">Long break (minutes)</string>
-    <string name="timer_setting_every">Long break after every (focus phases)</string>
-    <string name="timer_setting_keep_screen_on">Keep the screen on while the timer runs</string>
-    <string name="timer_save">Save</string>
-    <string name="timer_cancel">Cancel</string>
-
-    <string name="timer_today">Today</string>
-    <string name="timer_this_week">This week</string>
-    <string name="timer_no_label">No label</string>
-    <string name="timer_stats_empty">Focus time you finish adds up here, per label.</string>
-    <string name="timer_duration_hm">%1$d h %2$d min</string>
-    <string name="timer_duration_m">%d min</string>
-    <string name="timer_recent_sessions">Recent sessions (%1$d)</string>
-    <string name="timer_delete_session">Delete session</string>
-    <string name="timer_session_deleted">Session deleted</string>
-    <string name="timer_undo">Undo</string>
-
-    <string name="timer_card_none">No focus yet today</string>
-    <string name="timer_card_today">%1$s focused today</string>
-    <string name="timer_card_left">%d min left</string>
-    <string name="timer_card_up">Time is up</string>
-    <string name="timer_card_paused">Paused, %d min left</string>
+    <string name="timer_start_phase_minutes">بدء %1$s، %2$d دقيقة</string>
+    <string name="timer_notifications_off">اسمح بالإشعارات في إعدادات أندرويد حتى يرن المؤقت عندما يكون سهل مغلقاً.</string>
+    <string name="timer_settings_title">مدد المؤقت</string>
+    <string name="timer_setting_focus">التركيز (بالدقائق)</string>
+    <string name="timer_setting_short_break">استراحة قصيرة (بالدقائق)</string>
+    <string name="timer_setting_long_break">استراحة طويلة (بالدقائق)</string>
+    <string name="timer_setting_every">استراحة طويلة بعد كل (مراحل تركيز)</string>
+    <string name="timer_setting_keep_screen_on">إبقاء الشاشة مضاءة أثناء تشغيل المؤقت</string>
+    <string name="timer_save">حفظ</string>
+    <string name="timer_cancel">إلغاء</string>
+    <string name="timer_today">اليوم</string>
+    <string name="timer_this_week">هذا الأسبوع</string>
+    <string name="timer_no_label">بدون تسمية</string>
+    <string name="timer_stats_empty">وقت التركيز الذي تنهيه يتجمع هنا، حسب التسمية.</string>
+    <string name="timer_duration_hm">%1$d ساعة %2$d دقيقة</string>
+    <string name="timer_duration_m">%d دقيقة</string>
+    <string name="timer_recent_sessions">الجلسات الأخيرة (%1$d)</string>
+    <string name="timer_delete_session">حذف الجلسة</string>
+    <string name="timer_session_deleted">تم حذف الجلسة</string>
+    <string name="timer_undo">تراجع</string>
+    <string name="timer_card_none">لا تركيز بعد اليوم</string>
+    <string name="timer_card_today">ركزت اليوم %1$s</string>
+    <string name="timer_card_left">تبقى %d دقيقة</string>
+    <string name="timer_card_up">انتهى الوقت</string>
+    <string name="timer_card_paused">متوقف مؤقتاً، تبقى %d دقيقة</string>
 </resources>
